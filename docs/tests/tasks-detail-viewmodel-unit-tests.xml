@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.tasks.TaskDetailViewModelTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-27T11:32:54.378Z" hostname="DESKTOP-Q2FI2EI" time="0.211">
+  <properties/>
+  <testcase name="databaseUpdate_isReflectedOnDetailsScreen" classname="com.example.tasks.TaskDetailViewModelTest" time="0.2"/>
+  <testcase name="missingTask_emitsNotFound" classname="com.example.tasks.TaskDetailViewModelTest" time="0.003"/>
+  <testcase name="deleteTask_removesTaskAndStateBecomesNotFound" classname="com.example.tasks.TaskDetailViewModelTest" time="0.004"/>
+  <testcase name="existingTask_emitsSuccessState" classname="com.example.tasks.TaskDetailViewModelTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

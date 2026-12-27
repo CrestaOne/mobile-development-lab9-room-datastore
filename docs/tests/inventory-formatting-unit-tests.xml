@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.inventory.ItemFormattingTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-27T11:23:26.738Z" hostname="DESKTOP-Q2FI2EI" time="0.024">
+  <properties/>
+  <testcase name="price_isFormattedInRublesWithTwoDigits" classname="com.example.inventory.ItemFormattingTest" time="0.008"/>
+  <testcase name="price_roundsFractionToTwoDigits" classname="com.example.inventory.ItemFormattingTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="13" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-12-27T11:32:49" hostname="localhost">
+  <testsuite name="com.example.tasks.TaskDaoTest" tests="7" failures="0" errors="0" skipped="0" time="0.312" timestamp="2026-12-27T11:32:49" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="daoObserveTasksForDate_emitsUpdatedListAfterInsert" classname="com.example.tasks.TaskDaoTest" time="0.185" />
+    <testcase name="daoInsert_generatesIdAndStoresAllFields" classname="com.example.tasks.TaskDaoTest" time="0.014" />
+    <testcase name="daoGetTask_returnsNullForMissingId" classname="com.example.tasks.TaskDaoTest" time="0.011" />
+    <testcase name="daoDelete_removesTaskFromDatabase" classname="com.example.tasks.TaskDaoTest" time="0.027" />
+    <testcase name="daoObserveTasksForDate_filtersByDayAndSortsByTime" classname="com.example.tasks.TaskDaoTest" time="0.025" />
+    <testcase name="daoUpdate_changesTaskFields" classname="com.example.tasks.TaskDaoTest" time="0.017" />
+    <testcase name="daoObserveTask_emitsChangesAndThenNullAfterDelete" classname="com.example.tasks.TaskDaoTest" time="0.033" />
+  </testsuite>
+  <testsuite name="com.example.tasks.UserPreferencesRepositoryTest" tests="6" failures="0" errors="0" skipped="0" time="0.158" timestamp="2026-12-27T11:32:49" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="dateAndSortMode_areStoredTogether" classname="com.example.tasks.UserPreferencesRepositoryTest" time="0.107" />
+    <testcase name="setSortMode_titleAscendingIsPersisted" classname="com.example.tasks.UserPreferencesRepositoryTest" time="0.012" />
+    <testcase name="defaults_haveNoSelectedDateAndDateAscendingSort" classname="com.example.tasks.UserPreferencesRepositoryTest" time="0.006" />
+    <testcase name="setSortMode_dateDescendingIsPersisted" classname="com.example.tasks.UserPreferencesRepositoryTest" time="0.012" />
+    <testcase name="setSelectedDate_isStoredInDataStore" classname="com.example.tasks.UserPreferencesRepositoryTest" time="0.012" />
+    <testcase name="unknownStoredSortMode_fallsBackToDateAscending" classname="com.example.tasks.UserPreferencesRepositoryTest" time="0.009" />
+  </testsuite>
+</testsuites>

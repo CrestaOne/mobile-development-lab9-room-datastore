@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.tasks.TaskSortingTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-27T11:32:54.707Z" hostname="DESKTOP-Q2FI2EI" time="0.001">
+  <properties/>
+  <testcase name="dateAscending_sortsByDateThenTime" classname="com.example.tasks.TaskSortingTest" time="0.0"/>
+  <testcase name="dateDescending_sortsLatestFirst" classname="com.example.tasks.TaskSortingTest" time="0.001"/>
+  <testcase name="pageAndDate_roundTripAndClampOutsideRange" classname="com.example.tasks.TaskSortingTest" time="0.0"/>
+  <testcase name="alphabetical_sortsRussianTitlesIgnoreCase" classname="com.example.tasks.TaskSortingTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

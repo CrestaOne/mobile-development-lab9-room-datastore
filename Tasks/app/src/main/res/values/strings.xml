@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Задачи</string>
+    <string name="list_title">Задачи</string>
+    <string name="list_subtitle">Планировщик дел</string>
+    <string name="fab_add">Новая задача</string>
+    <string name="previous_day">Предыдущий день</string>
+    <string name="next_day">Следующий день</string>
+    <string name="calendar">Календарь</string>
+    <string name="today">Сегодня</string>
+    <string name="tomorrow">Завтра</string>
+    <string name="yesterday">Вчера</string>
+    <string name="date_hint">Смахните карточку, чтобы выбрать день</string>
+    <string name="sort_label">Сортировка</string>
+    <string name="sort_date_asc">По дате: сначала ранние</string>
+    <string name="sort_date_desc">По дате: сначала поздние</string>
+    <string name="sort_title_asc">По алфавиту: А–Я</string>
+    <string name="choose_date">Выбрать</string>
+    <string name="cancel">Отмена</string>
+    <string name="empty_title">На этот день задач нет</string>
+    <string name="empty_message">Нажмите «Новая задача», чтобы запланировать первое дело.</string>
+    <string name="loading">Загрузка…</string>
+
+    <string name="detail_title">Задача</string>
+    <string name="back">Назад</string>
+    <string name="detail_when">Когда</string>
+    <string name="detail_description">Описание</string>
+    <string name="edit">Редактировать</string>
+    <string name="delete">Удалить</string>
+    <string name="delete_dialog_title">Удалить задачу?</string>
+    <string name="delete_dialog_message">Задача «%1$s» будет удалена без возможности восстановления.</string>
+    <string name="task_not_found_title">Задача не найдена</string>
+    <string name="task_not_found_message">Возможно, она уже удалена.</string>
+    <string name="back_to_list">К списку</string>
+
+    <string name="editor_new_title">Новая задача</string>
+    <string name="editor_edit_title">Редактирование задачи</string>
+    <string name="editor_date_label">Дата выполнения</string>
+    <string name="editor_title_label">Название</string>
+    <string name="editor_title_placeholder">Например, встреча с командой</string>
+    <string name="editor_title_error">Введите название задачи</string>
+    <string name="editor_time_label">Время</string>
+    <string name="editor_change_time">Изменить</string>
+    <string name="editor_description_label">Описание</string>
+    <string name="editor_description_placeholder">Место, участники, заметки…</string>
+    <string name="editor_description_error">Введите описание задачи</string>
+    <string name="editor_time_dialog_title">Выберите время</string>
+    <string name="done">Готово</string>
+    <string name="save">Сохранить</string>
+    <string name="saving">Сохранение…</string>
+    <string name="save_error">Не удалось сохранить задачу. Попробуйте ещё раз.</string>
+    <string name="required_hint">Поля «Название» и «Описание» обязательны.</string>
+
+    <string name="tasks_count_one">На выбранный день %d задача</string>
+    <string name="tasks_count_few">На выбранный день %d задачи</string>
+    <string name="tasks_count_many">На выбранный день %d задач</string>
+</resources>

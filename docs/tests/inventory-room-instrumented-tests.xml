@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="6" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-12-27T11:32:33" hostname="localhost">
+  <testsuite name="com.example.inventory.ItemDaoTest" tests="6" failures="0" errors="0" skipped="0" time="0.353" timestamp="2026-12-27T11:32:33" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="daoDeleteItems_deletesAllItemsFromDB" classname="com.example.inventory.ItemDaoTest" time="0.241" />
+    <testcase name="daoGetAllItems_returnsAllItemsFromDB" classname="com.example.inventory.ItemDaoTest" time="0.030" />
+    <testcase name="daoInsert_insertsItemIntoDB" classname="com.example.inventory.ItemDaoTest" time="0.017" />
+    <testcase name="daoUpdateItems_updatesItemsInDB" classname="com.example.inventory.ItemDaoTest" time="0.024" />
+    <testcase name="daoGetItem_emitsNullAfterDelete" classname="com.example.inventory.ItemDaoTest" time="0.025" />
+    <testcase name="daoGetItem_returnsItemFromDB" classname="com.example.inventory.ItemDaoTest" time="0.016" />
+  </testsuite>
+</testsuites>

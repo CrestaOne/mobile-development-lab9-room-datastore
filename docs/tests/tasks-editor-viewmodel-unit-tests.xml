@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.tasks.TaskEditorViewModelTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-27T11:32:54.592Z" hostname="DESKTOP-Q2FI2EI" time="0.02">
+  <properties/>
+  <testcase name="editTask_saveUpdatesExistingRow" classname="com.example.tasks.TaskEditorViewModelTest" time="0.007"/>
+  <testcase name="missingTask_showsNotFound" classname="com.example.tasks.TaskEditorViewModelTest" time="0.002"/>
+  <testcase name="newTask_hasSelectedDateAndDefaultTime" classname="com.example.tasks.TaskEditorViewModelTest" time="0.0"/>
+  <testcase name="databaseFailure_showsSaveErrorAndReturnsFalse" classname="com.example.tasks.TaskEditorViewModelTest" time="0.003"/>
+  <testcase name="editTask_loadsExistingValues" classname="com.example.tasks.TaskEditorViewModelTest" time="0.002"/>
+  <testcase name="saveNewTask_trimsFieldsAndInsertsTask" classname="com.example.tasks.TaskEditorViewModelTest" time="0.002"/>
+  <testcase name="saveWithBlankFields_showsErrorsAndDoesNotWrite" classname="com.example.tasks.TaskEditorViewModelTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
